@@ -1,0 +1,5 @@
+Introduction to Machine Learning
+
+Machine Learning (ML) is a branch of Artificial Intelligence that allows computers to learn from data and improve automatically without being explicitly programmed.
+
+Instead of writing rules manually, you give data → the system finds patterns → makes predictions.
